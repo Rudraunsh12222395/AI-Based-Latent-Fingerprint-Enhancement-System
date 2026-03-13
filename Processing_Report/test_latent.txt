@@ -1,0 +1,17 @@
+Fingerprint Image Processing Report
+----------------------------------
+
+Image Name: test_latent.png
+
+Processing Steps
+1. AI Enhancement
+2. CLAHE Contrast Enhancement
+3. Ridge Sharpening
+4. Enhancement Strength Map
+5. Overlay Visualization
+
+Structure Aware Loss
+--------------------
+L1 Loss: 0.07910608452171468
+Gradient Loss: 0.018173953980516626
+Structure Loss: 0.0972800385022313
